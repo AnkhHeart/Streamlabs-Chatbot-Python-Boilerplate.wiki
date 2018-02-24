@@ -9,6 +9,5 @@ import clr
 clr.AddReference("IronPython.SQLite.dll")
 clr.AddReference("IronPython.Modules.dll")
 
-#   Import your Settings class
 from Settings_Module import MySettings
 `
