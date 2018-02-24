@@ -21,12 +21,12 @@ Parent.RemovePoints(data.User,data.UserName,100)
 ## Batch Adding
 ```C#
 //--------------------------
-// Synchronous
+// Syncronous
 //--------------------------
 List<string> AddPointsAll(PythonDictionary<string userid,long amount> data)
 
 //--------------------------
-// Asynchronous
+// Asyncronous
 //--------------------------
 List<string> AddPointsAllAsync(PythonDictionary<string userid,long amount> data,
 Action callback)
