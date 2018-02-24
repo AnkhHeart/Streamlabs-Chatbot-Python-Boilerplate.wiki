@@ -1,4 +1,4 @@
-[create an anchor](## Adding Currency to a Single user)
+## Adding Currency to a Single user
 ### Function
 ```C#
 bool AddPoints(string userid, string username, long amount)
