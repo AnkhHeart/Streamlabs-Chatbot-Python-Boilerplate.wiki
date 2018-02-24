@@ -103,3 +103,21 @@ def ReloadSettings(jsonData):
     ScriptSettings.Save(SettingsFile)
     return
 ```
+
+# 9. Unload & Cleanup
+```python
+#---------------------------
+#   [Optional] Unload (Called when a user reloads their scripts or closes the bot / cleanup stuff)
+#---------------------------
+def Unload():
+    return
+```
+
+# 10. Script Toggled
+```python
+#---------------------------
+#   [Optional] ScriptToggled (Notifies you when a user disables your script or enables it)
+#---------------------------
+def ScriptToggled(state):
+    return
+```
