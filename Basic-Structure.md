@@ -1,5 +1,6 @@
 # Step 1) Importing your libraries
-`#---------------------------
+`
+#---------------------------
 #   Import Libraries
 #---------------------------
 import os
@@ -12,4 +13,5 @@ clr.AddReference("IronPython.SQLite.dll")
 clr.AddReference("IronPython.Modules.dll")
 
 #   Import your Settings class
-from Settings_Module import MySettings`
+from Settings_Module import MySettings
+`
