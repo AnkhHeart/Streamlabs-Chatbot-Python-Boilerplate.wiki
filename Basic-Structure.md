@@ -1,8 +1,5 @@
 # Step 1) Importing your libraries
 `
-#---------------------------
-#   Import Libraries
-#---------------------------
 import os
 import sys
 import json
