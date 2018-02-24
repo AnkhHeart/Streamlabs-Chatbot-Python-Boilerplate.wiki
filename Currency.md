@@ -91,3 +91,32 @@ def callback(result):
     failedUsers = result # Returns a list of users that could not losecurrency because they were not in chat
     return
 ```
+
+## Retrieving User's Currency
+### Function
+```C#
+long GetPoints(string userid)
+```
+### Usage
+```Python
+result = Parent.GetPoints("ankhheart")
+```
+## Retrieving User's Hours Watched
+### Function
+```C#
+long GetHours(string userid)
+```
+### Usage
+```Python
+result = Parent.GetHours("ankhheart")
+```
+
+## Retrieving User's Rank
+### Function
+```C#
+long GetRank(string userid)
+```
+### Usage
+```Python
+result = Parent.GetRank("ankhheart")
+```
