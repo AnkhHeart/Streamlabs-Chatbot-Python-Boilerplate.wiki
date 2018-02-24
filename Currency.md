@@ -120,3 +120,86 @@ long GetRank(string userid)
 ```Python
 result = Parent.GetRank("ankhheart")
 ```
+
+## Retrieving Top X Users Based on Currency
+### Function
+```C#
+PythonDictionary<string userid,long amount> GetTopCurrency(int top)
+```
+### Usage
+```Python
+result = Parent.GetTopCurrency(10)
+```
+
+## Retrieving Top X Users Based on Hours Watched
+### Function
+```C#
+PythonDictionary<string userid,long amount> GetTopHours(int top)
+```
+### Usage
+```Python
+result = Parent.GetTopHours(10)
+```
+
+## Batch Retrieving User's Points
+### Function
+```C#
+PythonDictionary<string userid,long amount> GetPointsAll(List<string> userids)
+```
+### Usage
+```Python
+# Import List from .NET at the top of your page
+from System.Collections.Generic import List
+
+mylist = List[str](){
+'ankhheart',
+'momo',
+'castorr91',
+'must13',
+'wellbrained'
+}
+
+result = Parent.GetPointsAll(mylist)
+```
+
+## Batch Retrieving User's Ranks
+### Function
+```C#
+PythonDictionary<string userid,long amount> GetRanksAll(List<string> userids)
+```
+### Usage
+```Python
+# Import List from .NET at the top of your page
+from System.Collections.Generic import List
+
+mylist = List[str](){
+'ankhheart',
+'momo',
+'castorr91',
+'must13',
+'wellbrained'
+}
+
+result = Parent.GetRanksAll(mylist)
+```
+
+## Batch Retrieving User's Hours
+### Function
+```C#
+PythonDictionary<string userid,long amount> GetHoursAll(List<string> userids)
+```
+### Usage
+```Python
+# Import List from .NET at the top of your page
+from System.Collections.Generic import List
+
+mylist = List[str](){
+'ankhheart',
+'momo',
+'castorr91',
+'must13',
+'wellbrained'
+}
+
+result = Parent.GetHoursAll(mylist)
+```
