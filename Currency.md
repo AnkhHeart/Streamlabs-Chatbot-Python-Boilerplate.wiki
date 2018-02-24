@@ -55,4 +55,39 @@ def callback(result):
     return
 ```
 
+## Batch Removing
+```C#
+//--------------------------
+// Syncronous
+//--------------------------
+List<string> AddPointsAll(PythonDictionary<string userid,long amount> data)
 
+//--------------------------
+// Asyncronous
+//--------------------------
+List<string> AddPointsAllAsync(PythonDictionary<string userid,long amount> data,
+Action callback)
+```
+
+```Python
+#--------------------------
+# Syncronous
+#--------------------------
+dict = {
+'ankhheart': 100,
+'momo': 10
+}
+
+# Returns a list of users that could not lose currency because they were not in chat
+failedUsers = Parent.RemovePointsAll(dict)
+
+#--------------------------
+# Asyncronous
+#--------------------------
+
+Parent.RemovePointsAll(dict,callback)
+
+def callback(result):
+    failedUsers = result # Returns a list of users that could not losecurrency because they were not in chat
+    return
+```
