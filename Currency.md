@@ -19,6 +19,7 @@ Parent.RemovePoints(data.User,data.UserName,100)
 ```
 
 ## Batch Adding
+### Function
 ```C#
 //--------------------------
 // Syncronous
@@ -31,7 +32,7 @@ List<string> AddPointsAll(PythonDictionary<string userid,long amount> data)
 List<string> AddPointsAllAsync(PythonDictionary<string userid,long amount> data,
 Action callback)
 ```
-
+### Usage
 ```Python
 #--------------------------
 # Syncronous
@@ -56,6 +57,7 @@ def callback(result):
 ```
 
 ## Batch Removing
+### Function
 ```C#
 //--------------------------
 // Syncronous
@@ -68,7 +70,7 @@ List<string> AddPointsAll(PythonDictionary<string userid,long amount> data)
 List<string> AddPointsAllAsync(PythonDictionary<string userid,long amount> data,
 Action callback)
 ```
-
+### Usage
 ```Python
 #--------------------------
 # Syncronous
