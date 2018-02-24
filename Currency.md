@@ -17,3 +17,42 @@ bool RemovePoints(string userid, string username, long amount)
 ```python
 Parent.RemovePoints(data.User,data.UserName,100)
 ```
+
+## Batch Adding
+```C#
+//--------------------------
+// Synchronous
+//--------------------------
+List<string> AddPointsAll(PythonDictionary<string userid,long amount> data)
+
+//--------------------------
+// Asynchronous
+//--------------------------
+List<string> AddPointsAllAsync(PythonDictionary<string userid,long amount> data,
+Action callback)
+```
+
+```Python
+#--------------------------
+# Syncronous
+#--------------------------
+dict = {
+'ankhheart': 100,
+'momo': 10
+}
+
+# Returns a list of users that could not receive currency because they were not in chat
+failedUsers = Parent.AddPointsAll(dict)
+
+#--------------------------
+# Asyncronous
+#--------------------------
+
+Parent.AddPointsAll(dict,callback)
+
+def callback(result):
+    failedUsers = result # Returns a list of users that could not receive currency because they were not in chat
+    return
+```
+
+
