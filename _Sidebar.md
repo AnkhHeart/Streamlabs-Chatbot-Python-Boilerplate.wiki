@@ -15,4 +15,4 @@
 + [Stream Information](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Stream-Information)
 + [GameWisp Information](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/GameWisp-Information)
 + [Miscelaneous](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Miscelaneous)
-+ [Song Queue/Playlist Information](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Song-Queue-Playlist-Information)
++ [Song Queue/Playlist Info](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Song-Queue-Playlist-Information)
