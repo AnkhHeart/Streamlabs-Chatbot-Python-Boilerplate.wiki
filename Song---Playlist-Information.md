@@ -1,0 +1,32 @@
+# Song Object
+| Variable        | Usage               |
+|-----------------|---------------------|
+| Title           | obj.Title           |
+| RequestedBy     | obj.RequestedBy     |
+| RequestedByName | obj.RequestedByName |
+| ID              | obj.ID              |
+| URL             | obj.URL             |
+
+## Retrieve the next X amount of songs in the queue
+### Function
+```C#
+List<Song> GetSongQueue(int max)
+```
+### Use in Python
+```python
+songs = Parent.GetSongQueue(10)
+for obj in songs:
+     Parent.Log(ScriptName,obj.Title)
+```
+
+## Retrieve the next X amount of songs in the playlist
+### Function
+```C#
+List<Song> GetSongPlaylist(int max)
+```
+### Use in Python
+```python
+songs = Parent.GetSongPlaylist(10)
+for obj in songs:
+     Parent.Log(ScriptName,obj.Title)
+```
