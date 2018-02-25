@@ -34,7 +34,9 @@ Version = "1.0.0.0"
 #   Define Global Variables
 #---------------------------
 global SettingsFile
+SettingsFile = ""
 global ScriptSettings
+ScriptSettings = MySettings()
 ```
 
 # 4. Initialize Your Script
