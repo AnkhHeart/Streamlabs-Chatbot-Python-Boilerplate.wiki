@@ -8,3 +8,4 @@
 > [Checking Permissions](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Checking-Permissions)
 > [Retrieving Viewers](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Retrieving-Viewers)
 > [Cooldown Management](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Cooldown-Management)
+> [OBS](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/OBS)
