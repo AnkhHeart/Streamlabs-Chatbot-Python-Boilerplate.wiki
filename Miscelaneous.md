@@ -48,3 +48,17 @@ bool PlaySound(string filePath, float volume)
 ```python
 result = Parent.PlaySound("C:\airhorn.mp3",1.0)
 ```
+
+
+## Retrieve X amount of Users that are in the Queue at the moment
+### Function
+```C#
+PythonDictionary<int,string> GetQueue(int max)
+```
+### Use in Python
+```python
+result = Parent.GetQueue(10)
+
+for obj in result :
+     Parent.Log(ScriptName,obj.Value)
+```
