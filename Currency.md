@@ -205,3 +205,32 @@ mylist = List[str](){
 
 result = Parent.GetHoursAll(mylist)
 ```
+
+## Batch Retrieving User's Currency Information
+### Currency Object
+| Variable                      | Usage               |
+|-------------------------------|---------------------|
+| string UserId                 | obj.UserId          |
+| string UserName               | obj.UserName        |
+| long Points                   | obj.RequestedByName |
+| long TimeWatched (In Minutes) | obj.TimeWatched     |
+| string Rank                   | obj.Rank            |
+### Function
+```C#
+List<Currency> GetCurrencyUsers(List<string> userids)
+```
+### Usage
+```Python
+# Import List from .NET at the top of your page
+from System.Collections.Generic import List
+
+mylist = List[str](){
+'ankhheart',
+'momo',
+'castorr91',
+'must13',
+'wellbrained'
+}
+
+result = Parent.GetCurrencyUsers(mylist)
+```
