@@ -8,6 +8,16 @@ int GetRandom(int min, int max)
 result = Parent.GetRandom(0,100)
 ```
 
+## Retrieve the Currency Platform that the Chatbot is being used on
+### Function
+```C#
+string GetStreamingService()
+```
+### Use in Python
+```python
+result = Parent.GetStreamingService()
+```
+
 ## Getting the Stream's Channel Name (Only applicable to Twitch)
 ### Function
 ```C#
