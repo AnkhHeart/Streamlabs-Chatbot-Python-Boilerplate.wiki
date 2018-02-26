@@ -212,7 +212,7 @@ result = Parent.GetHoursAll(mylist)
 |-------------------------------|---------------------|
 | string UserId                 | obj.UserId          |
 | string UserName               | obj.UserName        |
-| long Points                   | obj.RequestedByName |
+| long Points                   | obj.Points|
 | long TimeWatched (In Minutes) | obj.TimeWatched     |
 | string Rank                   | obj.Rank            |
 ### Function
