@@ -62,7 +62,16 @@
   }
 }
 ```
+## Output File
+Each UI_Config file has to start off with the first element being "output_file" this will tell the
+bot where the file should be saved to and how it should be called. This file has to always be
+of type .json.
+```json
+"output_file": "settings.json"
+```
 ## TextBox
+In order to create a Textbox you need to follow this format. The group label will be used to
+sort all your UI elements in nice Expander boxes so everything looks clean.
 ```json
 {
   "cd_response": {
@@ -75,6 +84,7 @@
 }
 ```
 ## CheckBox
+In order to create a Checkbox you need to follow this format. 
 ```json
 {
   "use_cd": {
@@ -87,6 +97,9 @@
 }
 ```
 ## NumberBox
+In order to create a Numberbox which is a Textbox that only allows Numbers to be typed
+you would need to follow this format.
+
 ```json
 {
   "cd": {
@@ -99,6 +112,7 @@
 }
 ```
 ## Dropdown
+In order to create a Dropdown you will need to follow this format.
 ```json
 {
   "choice": {
@@ -116,6 +130,7 @@
 }
 ```
 ## ColorPicker
+In order to create a Colorpicker you will need to follow this format.
 ```json
 {
   "headcolor": {
@@ -128,6 +143,7 @@
 }
 ```
 ## Slider
+In order to create a Slider you will need to follow this format.
 ```json
 {
   "interval": {
@@ -143,6 +159,9 @@
 }
 ```
 ## Button
+In order to create a Button you will need to follow this format. The function refers to the
+Python Script function that should be called. The wsevent refers to the Websocket Event that
+should be sent when clicking the button.
 ```json
 {
   "btnStart": {
