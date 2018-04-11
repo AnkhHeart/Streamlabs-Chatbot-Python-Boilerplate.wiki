@@ -1,7 +1,9 @@
 [Home](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki)
 
 [Basic Structure](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Basic-Structure)
+
 [Create UI](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Creating-UI-Config-File)
+
 [Data Object](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Data-Object)
 
 [Parent Object](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Parent)
