@@ -5,7 +5,7 @@ var API_Socket = "ws://127.0.0.1:3337/streamlabs";
 ```
 Simply reference the API_Key.js file and use the above variables in your code.
 
-# 1. Basic Setup
+# Basic Setup
 ```javascript
 //---------------------------------
 //  Variables
