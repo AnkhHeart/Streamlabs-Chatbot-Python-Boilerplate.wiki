@@ -36,7 +36,7 @@
 {
   "event": "EVENT_DONATION",
   "data": {
-    "name": " UXM_g-vEyFpCu9R7BL4O32gw",
+    "userId": "UXM_g-vEyFpCu9R7BL4O32gw",
     "display_name": "Ankh Heart",
     "amount": "10",
     "currency": "EUR",
