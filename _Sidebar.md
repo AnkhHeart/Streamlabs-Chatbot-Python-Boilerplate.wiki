@@ -21,6 +21,7 @@
 + [Twitch Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Twitch-Notification-Events)
 + [Youtube Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Youtube-Notification-Events)
 + [Mixer Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Mixer-Notification-Events)
++ [Counter](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Counter-Events)
 + [Poll](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Poll-Events)
 + [Betting](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Betting-Events)
 + [Giveaway](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Giveaway-Events)
