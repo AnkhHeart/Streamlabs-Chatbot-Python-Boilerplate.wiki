@@ -37,8 +37,6 @@ KeyValuePair<string,string> GetNowPlaying()
 ```
 ```python
 song = Parent.GetNowPlaying()
-# Title
-Parent.Log(ScriptName,song.Key)
-# Requested By
-Parent.Log(ScriptName,song.Value)
+Parent.Log(ScriptName,"Title: " + song.Key)
+Parent.Log(ScriptName,"Requested By: " + song.Value)
 ```
