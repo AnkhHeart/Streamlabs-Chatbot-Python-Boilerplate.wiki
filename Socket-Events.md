@@ -4,3 +4,52 @@ var API_Key = "6d5f87e923539c5b14f70afcdac2er67g8b";
 var API_Socket = "ws://127.0.0.1:3337/streamlabs";
 ```
 Simply reference the API_Key.js file and use the above variables in your code.
+
+# 1. Basic Setup
+```javascript
+var socket = new WebSocket(API_Socket);
+
+socket.onopen = function()
+	{
+		// Format your Authentication Information
+		var auth = {
+			author: "AnkhHeart",
+			website: "https://Streamlabs.com",
+			api_key: API_Key,
+			events: [
+				"EVENT_SUB",
+				"EVENT_GW_SUB",
+				"EVENT_FOLLOW"
+			]
+		}
+		
+		//  Send your Data to the server
+		socket.send(JSON.stringify(auth));
+	};
+
+	//---------------------------------
+	//  Error Event
+	//---------------------------------
+	socket.onerror = function(error)
+	{
+		//  Something went terribly wrong... Respond?!
+		console.log("Error: " + error);
+	}
+
+	//---------------------------------
+	//  Message Event
+	//---------------------------------
+	socket.onmessage = function (message) 
+	{
+		//  You have received new data now process it
+		console.log(message.data);
+	}
+
+	//---------------------------------
+	//  Message Event
+	//---------------------------------
+	socket.onclose = function () 
+	{
+		//  Connection has been closed by you or the server
+		console.log("Connection Closed!");
+	} 
