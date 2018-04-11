@@ -7,49 +7,57 @@ Simply reference the API_Key.js file and use the above variables in your code.
 
 # 1. Basic Setup
 ```javascript
+//---------------------------------
+//  Variables
+//---------------------------------
 var socket = new WebSocket(API_Socket);
 
+//---------------------------------
+//  Open Event
+//---------------------------------
 socket.onopen = function()
-	{
-		// Format your Authentication Information
-		var auth = {
-			author: "AnkhHeart",
-			website: "https://Streamlabs.com",
-			api_key: API_Key,
-			events: [
-				"EVENT_SUB",
-				"EVENT_GW_SUB",
-				"EVENT_FOLLOW"
-			]
-		}
-		
-		//  Send your Data to the server
-		socket.send(JSON.stringify(auth));
-	};
-
-	//---------------------------------
-	//  Error Event
-	//---------------------------------
-	socket.onerror = function(error)
-	{
-		//  Something went terribly wrong... Respond?!
-		console.log("Error: " + error);
+{
+	// Format your Authentication Information
+	var auth = {
+		author: "AnkhHeart",
+		website: "https://Streamlabs.com",
+		api_key: API_Key,
+		events: [
+			"EVENT_SUB",
+			"EVENT_GW_SUB",
+			"EVENT_FOLLOW",
+			"EVENT_HOST"
+		]
 	}
+	
+	//  Send your Data to the server
+	socket.send(JSON.stringify(auth));
+};
 
-	//---------------------------------
-	//  Message Event
-	//---------------------------------
-	socket.onmessage = function (message) 
-	{
-		//  You have received new data now process it
-		console.log(message.data);
-	}
+//---------------------------------
+//  Error Event
+//---------------------------------
+socket.onerror = function(error)
+{
+	//  Something went terribly wrong... Respond?!
+	console.log("Error: " + error);
+}
 
-	//---------------------------------
-	//  Message Event
-	//---------------------------------
-	socket.onclose = function () 
-	{
-		//  Connection has been closed by you or the server
-		console.log("Connection Closed!");
-	} 
+//---------------------------------
+//  Message Event
+//---------------------------------
+socket.onmessage = function (message) 
+{
+	//  You have received new data now process it
+	console.log(message.data);
+}
+
+//---------------------------------
+//  Message Event
+//---------------------------------
+socket.onclose = function () 
+{
+	//  Connection has been closed by you or the server
+	console.log("Connection Closed!");
+}   
+```
