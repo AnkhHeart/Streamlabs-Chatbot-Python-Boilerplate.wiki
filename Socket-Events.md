@@ -53,7 +53,7 @@ socket.onmessage = function (message)
 }
 
 //---------------------------------
-//  Message Event
+//  Close Event
 //---------------------------------
 socket.onclose = function () 
 {
