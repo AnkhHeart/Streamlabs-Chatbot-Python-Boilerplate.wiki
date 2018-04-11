@@ -65,6 +65,7 @@
 {
   "event": "EVENT_DONATION",
   "data": {
+    "userId": "156786",
     "name": "ankhheart",
     "display_name": "AnkhHeart",
     "amount": "10",
