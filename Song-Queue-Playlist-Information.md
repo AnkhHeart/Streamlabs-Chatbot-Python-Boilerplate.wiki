@@ -32,9 +32,11 @@ for obj in songs:
 ```
 
 ## Get the Current song that's playing
+### Function
 ```C#
 KeyValuePair<string,string> GetNowPlaying()
 ```
+## Use in Python
 ```python
 song = Parent.GetNowPlaying()
 Parent.Log(ScriptName,"Title: " + song.Key)
