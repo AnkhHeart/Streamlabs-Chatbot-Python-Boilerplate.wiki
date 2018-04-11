@@ -18,3 +18,6 @@ in order to keep things clean and easily share-able with other users
 The best way to distribute your Script is to Zip everything up nicely. Here a small example of
 what a proper Streamlabs Chatbot Script would look like in the form of a .Zip file.
 The Zip file should contain 1 single folder with the script name:
+[[https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/blob/master/Wiki/Images/Folder_Structure_1.png]]
+Fill the folder with your script(s) and dependencies:
+[[https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/blob/master/Wiki/Images/Folder_Structure_2.png]]
