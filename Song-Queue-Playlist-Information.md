@@ -30,3 +30,15 @@ songs = Parent.GetSongPlaylist(10)
 for obj in songs:
      Parent.Log(ScriptName,obj.Title)
 ```
+
+## Get the Current song that's playing
+```C#
+KeyValuePair<string,string> GetNowPlaying()
+```
+```python
+song = Parent.GetNowPlaying()
+# Title
+Parent.Log(ScriptName,song.Key)
+# Requested By
+Parent.Log(ScriptName,song.Value)
+```
