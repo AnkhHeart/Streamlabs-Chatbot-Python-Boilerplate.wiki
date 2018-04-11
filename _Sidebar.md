@@ -16,3 +16,7 @@
 + [GameWisp Information](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/GameWisp-Information)
 + [Miscelaneous](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Miscelaneous)
 + [Song Queue/Playlist Info](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Song-Queue-Playlist-Information)
+[Socket Events](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Socket-Events)
++ [Twitch Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Twitch-Notification-Events)
++ [Youtube Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Youtube-Notification-Events)
++ [Mixer Notification](https://github.com/AnkhHeart/Streamlabs-Chatbot-Python-Boilerplate/wiki/Mixer-Notification-Events)
