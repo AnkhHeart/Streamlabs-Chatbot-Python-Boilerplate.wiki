@@ -16,13 +16,15 @@
     "currency_name": "Clouds",
     "entries": [
       {
-        "Key": "ankhheart",
-        "Value": 1
+        "userid": "ankhheart/4598794548/UXM_g-vEyFpCu9R7BL4O32gw",
+        "name": "ankhheart",
+        "tickets": 1
       },
       {
-        "Key": "mohammedbaraax1",
-        "Value": 1
-      }
+        "userid": "mohammedbaraax1/5689751416/UCM_g-eVyFpCu9R7BL5049gw",
+        "name": "mohammedbaraax1",
+        "tickets": 1
+      },
     ]
   }
 }
