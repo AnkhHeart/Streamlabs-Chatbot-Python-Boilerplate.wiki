@@ -50,6 +50,16 @@ bool IsFromYoutube()
 result = data.IsFromYoutube()
 ```
 
+## Check if The Message came from Mixer Chat
+### Function
+```C#
+bool IsFromMixer()
+```
+### Use in Python
+```python
+result = data.IsFromMixer()
+```
+
 ## Check if The Message came from Discord
 ### Function
 ```C#
