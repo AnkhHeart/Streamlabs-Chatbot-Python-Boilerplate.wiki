@@ -62,6 +62,7 @@ socket.onclose = function ()
 }   
 ```
 # HTML
+The next step would be to create a simple HTML file with an accompanying CSS file which would run the javascript either within your local browser or an OBS browsersource. This will allow you to create animations, notifications, whichever crazy ideas you can come up with 😊
 ```html
 <!DOCTYPE html>
 <html>
