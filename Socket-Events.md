@@ -61,3 +61,18 @@ socket.onclose = function ()
 	console.log("Connection Closed!");
 }   
 ```
+# HTML
+```html
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>Task List Example</title>
+</head>
+<body id="output">
+
+<script src="API_Key.js"></script>
+<script src="client.js"></script>
+</body>
+</html>
+```
