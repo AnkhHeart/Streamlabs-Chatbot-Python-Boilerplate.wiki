@@ -1,4 +1,5 @@
 # 1. Importing your libraries
+This is where you will import any necessary libraries that you require for your Python Script.
 ```python
 #---------------------------
 #   Import Libraries
@@ -17,6 +18,7 @@ from Settings_Module import MySettings
 ```
 
 # 2. Include Script Information
+These variables are required since they will be used to Display Errors in the PythonScriptErrorlog.txt located in the Logs folder / Scripts Tab under settings in case a script is not behaving properly. This is required for both StreamlabsSystems & StreamlabsParameters.
 ```python
 #---------------------------
 #   [Required] Script Information
@@ -29,6 +31,9 @@ Version = "1.0.0.0"
 ```
 
 # 3. Define Global Variables
+Declare your Global Variables next. You will be able to use these within the Init, Tick and Execute functions. Once you want to edit a Global Variable you will need to use ex:
+global m_Response
+m_Response = "This is the replacement"
 ```python
 #---------------------------
 #   Define Global Variables
@@ -40,6 +45,7 @@ ScriptSettings = MySettings()
 ```
 
 # 4. Initialize Your Script
+Initialize anything that you want here. This function will only be called when the script is loaded.
 ```python
 #---------------------------
 #   [Required] Initialize Data (Only called on load)
@@ -59,6 +65,7 @@ def Init():
 ```
 
 # 5. Execute Based on Incoming Data
+The execute function will be called when there is a new chat message to be processed. If there are no new messages then this function will not be called. It also receives data which you can process to create to create your own commands, games, … More info on the data type can be found below.
 ```python
 #---------------------------
 #   [Required] Execute Data / Process messages
@@ -73,6 +80,7 @@ def Execute(data):
 ```
 
 # 6. Tick
+This is the Tick function and will be executed every time the program progresses. As you can see there is no data variable here. So use this function when you don't require data but want to do something while there is no data.
 ```python
 #---------------------------
 #   [Required] Tick method (Gets called during every iteration even when there is no incoming data)
@@ -82,6 +90,7 @@ def Tick():
 ```
 
 # 7. (Optional) Parse
+The Parse function is used to create your own parameters and extend the built in ones. When dealing with Parsing make sure to always return the parseString but replace your parameter inside of the string. In case the parameter is not present inside of the string just pass the parseString back so other Parameters can continue parsing.
 ```python
 #---------------------------
 #   [Optional] Parse method (Allows you to create your own custom $parameters) 
@@ -95,6 +104,7 @@ def Parse(parseString, userid, username, targetid, targetname, message):
 ```
 
 # 8. (Optional) Reload Settings
+The ReloadSettings function is an optional function that you can add that will automatically be called once a user clicks on the Save Settings button in the scripts tab. The entire Json object will be passed to the function so you can load that back into your settings.
 ```python
 #---------------------------
 #   [Optional] Reload Settings (Called when a user clicks the Save Settings button in the Chatbot UI)
@@ -107,6 +117,7 @@ def ReloadSettings(jsonData):
 ```
 
 # 9. Unload & Cleanup
+The Unload function is an optional function that gets called when a script is getting reloaded , unloaded or Streamlabs Chatbot gets closed.
 ```python
 #---------------------------
 #   [Optional] Unload (Called when a user reloads their scripts or closes the bot / cleanup stuff)
@@ -116,6 +127,7 @@ def Unload():
 ```
 
 # 10. Script Toggled
+The ScriptToggled function is an optional function that gets called when your script is Enabled/Disabled through the Streamlabs Chatbot UI. The state object is just a plain Boolean which either contains True or False.
 ```python
 #---------------------------
 #   [Optional] ScriptToggled (Notifies you when a user disables your script or enables it)
